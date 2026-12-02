@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI &amp; ML | GLAMET Study Materials</title>
+    <link rel="stylesheet" href="../css/study-materials.css">
+</head>
+<body>
+    <header class="study-navbar">
+        <a class="study-brand" href="../courses.html" style="text-decoration:none;">GLAMET</a>
+        <nav class="study-nav" aria-label="Main navigation">
+            <a href="../courses.html">All Courses</a>
+            <a href="../ai-ml.html">Dashboard</a>
+            <a href="#study-content" class="active">Study Materials</a>
+        </nav>
+    </header>
+    <section class="study-heading">
+        <p class="eyebrow">GLAMET ACADEMY · LEARNING SPACE</p>
+        <h1>AI &amp; ML Study Materials</h1>
+        <p>Learn each topic at your own pace. Start with the fundamentals, work through the examples and use the practice activity to check your understanding.</p>
+        <a class="back-link" href="../ai-ml.html">← Back to AI &amp; ML Dashboard</a>
+    </section>
+    <div class="study-layout">
+        <aside class="topic-sidebar">
+            <h2>AI &amp; ML</h2>
+            <p class="sidebar-subtitle">Course contents</p>
+            <details class="topic-menu" open>
+                <summary>01. AI and Machine Learning Foundations</summary>
+                <div class="topic-links">
+                    <a href="#lesson-1-1">What is Artificial Intelligence?</a>
+                    <a href="#lesson-1-2">Machine Learning Basics</a>
+                    <a href="#lesson-1-3">Types of Learning</a>
+                </div>
+            </details>
+            <details class="topic-menu" >
+                <summary>02. Python and Data Preparation</summary>
+                <div class="topic-links">
+                    <a href="#lesson-2-1">Python for AI</a>
+                    <a href="#lesson-2-2">Preparing a Dataset</a>
+                    <a href="#lesson-2-3">Training and Testing Data</a>
+                </div>
+            </details>
+            <details class="topic-menu" >
+                <summary>03. Machine Learning Models</summary>
+                <div class="topic-links">
+                    <a href="#lesson-3-1">Regression</a>
+                    <a href="#lesson-3-2">Classification</a>
+                    <a href="#lesson-3-3">Clustering</a>
+                </div>
+            </details>
+            <details class="topic-menu" >
+                <summary>04. Model Evaluation and Projects</summary>
+                <div class="topic-links">
+                    <a href="#lesson-4-1">Evaluation Metrics</a>
+                    <a href="#lesson-4-2">Overfitting and Underfitting</a>
+                    <a href="#lesson-4-3">Mini Project Workflow</a>
+                </div>
+            </details>
+        </aside>
+        <main class="study-content" id="study-content">
+            <section class="study-intro">
+                <h2>Welcome to your study space</h2>
+                <p>This page is organised into modules so you can move through the course in a clear order. Choose a topic from the left, read the explanation and try the activity before moving on.</p>
+            
+<div class="study-guidance"><strong>How to use these notes</strong><p>Read one lesson at a time. Make short notes, work through the examples already provided, complete the understanding checks, and revisit topics you cannot yet explain clearly. The detailed reading notes below each lesson are designed to help you move from knowing a definition to applying the idea.</p></div>
+</section>
+            <section class="course-roadmap" aria-label="Detailed course roadmap">
+                <div class="roadmap-heading"><span class="lesson-label">YOUR COMPLETE LEARNING PATH</span><h2>Learn AI &amp;amp; ML Study Materials step by step</h2><p>Use this roadmap alongside the lessons above. Each module explains what to study, what to practise and what you should be able to do before moving forward.</p></div>
+                <div class="roadmap-grid"><article class="roadmap-card">
+            <div class="roadmap-card-top"><span>MODULE 01</span><span class="module-tag">Guided learning</span></div>
+            <h3>AI foundations</h3>
+            <p class="roadmap-focus"><strong>Learn these concepts</strong><br>AI vs. automation; intelligent agents and search; data, features, labels and models</p>
+            <div class="roadmap-task"><strong>Hands-on activity</strong><p>Compare a rule-based calculator with an image classifier. Identify the input, expected output and where learning from examples is useful.</p></div>
+            <p class="roadmap-outcome"><strong>By the end, you should be able to:</strong> Explain AI, ML and deep learning, and choose a suitable learning approach for a problem.</p>
+        </article><article class="roadmap-card">
+            <div class="roadmap-card-top"><span>MODULE 02</span><span class="module-tag">Guided learning</span></div>
+            <h3>Python and data preparation</h3>
+            <p class="roadmap-focus"><strong>Learn these concepts</strong><br>Python functions and collections; NumPy arrays and Pandas DataFrames; missing values, duplicates, encoding and scaling</p>
+            <div class="roadmap-task"><strong>Hands-on activity</strong><p>Load a CSV, inspect shape and data types, check missing values, clean duplicates and document every change.</p></div>
+            <p class="roadmap-outcome"><strong>By the end, you should be able to:</strong> Prepare a reproducible dataset and explain why data quality affects model quality.</p>
+        </article><article class="roadmap-card">
+            <div class="roadmap-card-top"><span>MODULE 03</span><span class="module-tag">Guided learning</span></div>
+            <h3>Machine learning models</h3>
+            <p class="roadmap-focus"><strong>Learn these concepts</strong><br>Linear and logistic regression; decision trees and K-nearest neighbours; K-Means clustering and feature selection</p>
+            <div class="roadmap-task"><strong>Hands-on activity</strong><p>Train a simple classifier on a labelled dataset, then compare it with a baseline. Try clustering only when labels are unavailable.</p></div>
+            <p class="roadmap-outcome"><strong>By the end, you should be able to:</strong> Distinguish prediction tasks and describe the assumptions and limits of common algorithms.</p>
+        </article><article class="roadmap-card">
+            <div class="roadmap-card-top"><span>MODULE 04</span><span class="module-tag">Guided learning</span></div>
+            <h3>Evaluation and projects</h3>
+            <p class="roadmap-focus"><strong>Learn these concepts</strong><br>Train/validation/test split; confusion matrix, precision, recall and F1; cross-validation, bias, variance and model documentation</p>
+            <div class="roadmap-task"><strong>Hands-on activity</strong><p>Build a small student-performance or spam-classification project. Record the objective, data source, baseline, metric and limitations.</p></div>
+            <p class="roadmap-outcome"><strong>By the end, you should be able to:</strong> Evaluate a model on unseen data and present a responsible, evidence-based conclusion.</p>
+        </article></div>
+                <section class="study-method">
+                    <span class="lesson-label">A PRACTICAL STUDY ROUTINE</span><h2>How to learn this course effectively</h2>
+                    <ol><li><strong>Understand:</strong> Read one lesson and write the main idea in your own words.</li><li><strong>Practise:</strong> Complete the hands-on activity and work through an example without looking at the notes.</li><li><strong>Recall:</strong> Close the page and explain the topic aloud or write five key points from memory.</li><li><strong>Apply:</strong> Connect the concept to a small task, case study or real-world situation.</li><li><strong>Review:</strong> Revisit difficult topics after a day and again at the end of the week.</li></ol>
+                </section>
+                <section class="course-project"><span class="lesson-label">PUT YOUR LEARNING TO WORK</span><h2>End-of-course portfolio task</h2><p>Prepare one small piece of work that demonstrates what you have learned in AI &amp;amp; ML Study Materials. Include the problem or objective, the steps you followed, the result, what you learned and what you would improve next. Keep your work organised so you can use it for revision or to discuss your skills in an interview.</p><p class="project-reminder"><strong>Learner tip:</strong> Do not rush through all the modules. Move ahead when you can explain the key ideas and complete the practice task independently.</p></section>
+            </section>
+
+            <section class="lesson-section" id="lesson-1-1">
+                <span class="lesson-label">Module 1 · AI and Machine Learning Foundations</span>
+                <h2>What is Artificial Intelligence?</h2>
+                <p>Artificial Intelligence is the field of building systems that perform tasks associated with human intelligence, such as recognising patterns and understanding language.</p>
+                <h3>Remember this</h3>
+                <pre><code>Example: a system that identifies objects in photographs.</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Example: a system that identifies objects in photographs.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>What is Artificial Intelligence?</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Artificial Intelligence is the field of building systems that perform tasks associated with human intelligence, such as recognising patterns and understanding language.. In the wider module, <strong>AI and Machine Learning Foundations</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>What is Artificial Intelligence?</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>What is Artificial Intelligence?</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-1-2">
+                <span class="lesson-label">Module 1 · AI and Machine Learning Foundations</span>
+                <h2>Machine Learning Basics</h2>
+                <p>Machine learning uses data to learn patterns and make predictions instead of relying only on hand-written rules.</p>
+                <h3>Remember this</h3>
+                <pre><code>Input data → Learning algorithm → Trained model</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Input data → Learning algorithm → Trained model</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Machine Learning Basics</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Machine learning uses data to learn patterns and make predictions instead of relying only on hand-written rules.. In the wider module, <strong>AI and Machine Learning Foundations</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Machine Learning Basics</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Machine Learning Basics</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-1-3">
+                <span class="lesson-label">Module 1 · AI and Machine Learning Foundations</span>
+                <h2>Types of Learning</h2>
+                <p>Supervised learning uses labelled examples. Unsupervised learning looks for structure in unlabelled data. Reinforcement learning learns through feedback and rewards.</p>
+                <h3>Remember this</h3>
+                <pre><code>Examples: classification, clustering and game-playing agents.</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Examples: classification, clustering and game-playing agents.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Types of Learning</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Supervised learning uses labelled examples. Unsupervised learning looks for structure in unlabelled data. Reinforcement learning learns through feedback and rewards.. In the wider module, <strong>AI and Machine Learning Foundations</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Types of Learning</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Types of Learning</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-2-1">
+                <span class="lesson-label">Module 2 · Python and Data Preparation</span>
+                <h2>Python for AI</h2>
+                <p>Python is popular in AI because its libraries support data handling, numerical work and model development.</p>
+                <h3>Example</h3>
+                <pre><code>import numpy as np
+values = np.array([2, 4, 6])
+print(values.mean())</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Run or adapt this example in your own practice, then explain the result in your notes.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Python for AI</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Python is popular in AI because its libraries support data handling, numerical work and model development.. In the wider module, <strong>Python and Data Preparation</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Python for AI</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Python for AI</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-2-2">
+                <span class="lesson-label">Module 2 · Python and Data Preparation</span>
+                <h2>Preparing a Dataset</h2>
+                <p>Data preparation includes checking missing values, removing duplicates, encoding categories and scaling numerical features.</p>
+                <h3>Example</h3>
+                <pre><code>import pandas as pd
+data = pd.read_csv(&#x27;data.csv&#x27;)
+print(data.head())</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Run or adapt this example in your own practice, then explain the result in your notes.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Preparing a Dataset</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Data preparation includes checking missing values, removing duplicates, encoding categories and scaling numerical features.. In the wider module, <strong>Python and Data Preparation</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Preparing a Dataset</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Preparing a Dataset</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-2-3">
+                <span class="lesson-label">Module 2 · Python and Data Preparation</span>
+                <h2>Training and Testing Data</h2>
+                <p>A dataset is commonly divided into training and testing portions. The model learns from the training data and is evaluated on unseen test data.</p>
+                <h3>Remember this</h3>
+                <pre><code>Training data → Model
+Test data → Evaluation</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Training data → Model
+Test data → Evaluation</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Training and Testing Data</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: A dataset is commonly divided into training and testing portions. The model learns from the training data and is evaluated on unseen test data.. In the wider module, <strong>Python and Data Preparation</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Training and Testing Data</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Training and Testing Data</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-3-1">
+                <span class="lesson-label">Module 3 · Machine Learning Models</span>
+                <h2>Regression</h2>
+                <p>Regression predicts a continuous value, such as a house price or delivery time.</p>
+                <h3>Remember this</h3>
+                <pre><code>Example: predict a numeric sales value.</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Example: predict a numeric sales value.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Regression</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Regression predicts a continuous value, such as a house price or delivery time.. In the wider module, <strong>Machine Learning Models</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Regression</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Regression</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-3-2">
+                <span class="lesson-label">Module 3 · Machine Learning Models</span>
+                <h2>Classification</h2>
+                <p>Classification assigns an input to a category, such as spam or not spam.</p>
+                <h3>Remember this</h3>
+                <pre><code>Example: email → spam / not spam</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Example: email → spam / not spam</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Classification</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Classification assigns an input to a category, such as spam or not spam.. In the wider module, <strong>Machine Learning Models</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Classification</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Classification</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-3-3">
+                <span class="lesson-label">Module 3 · Machine Learning Models</span>
+                <h2>Clustering</h2>
+                <p>Clustering groups similar records without pre-existing labels. K-Means is one commonly taught clustering method.</p>
+                <h3>Remember this</h3>
+                <pre><code>Example: grouping customers by purchasing patterns.</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Example: grouping customers by purchasing patterns.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Clustering</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Clustering groups similar records without pre-existing labels. K-Means is one commonly taught clustering method.. In the wider module, <strong>Machine Learning Models</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Clustering</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Clustering</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-4-1">
+                <span class="lesson-label">Module 4 · Model Evaluation and Projects</span>
+                <h2>Evaluation Metrics</h2>
+                <p>Accuracy, precision, recall and F1-score help assess classification models. The right metric depends on the problem.</p>
+                <h3>Remember this</h3>
+                <pre><code>Accuracy = correct predictions / total predictions</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Accuracy = correct predictions / total predictions</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Evaluation Metrics</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Accuracy, precision, recall and F1-score help assess classification models. The right metric depends on the problem.. In the wider module, <strong>Model Evaluation and Projects</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Evaluation Metrics</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Evaluation Metrics</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-4-2">
+                <span class="lesson-label">Module 4 · Model Evaluation and Projects</span>
+                <h2>Overfitting and Underfitting</h2>
+                <p>Overfitting happens when a model memorises training examples. Underfitting happens when it fails to learn useful patterns.</p>
+                <h3>Remember this</h3>
+                <pre><code>Compare training and test performance.</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Compare training and test performance.</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Overfitting and Underfitting</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Overfitting happens when a model memorises training examples. Underfitting happens when it fails to learn useful patterns.. In the wider module, <strong>Model Evaluation and Projects</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Overfitting and Underfitting</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Overfitting and Underfitting</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+            <section class="lesson-section" id="lesson-4-3">
+                <span class="lesson-label">Module 4 · Model Evaluation and Projects</span>
+                <h2>Mini Project Workflow</h2>
+                <p>Choose a clear problem, collect suitable data, explore it, train a baseline model, evaluate results and explain limitations.</p>
+                <h3>Remember this</h3>
+                <pre><code>Problem → Data → Model → Evaluation → Report</code></pre>
+                <div class="practice-note"><strong>Try it:</strong> Problem → Data → Model → Evaluation → Report</div>
+            
+<div class="lesson-expansion">
+  <p class="expansion-kicker">DETAILED READING NOTES</p>
+  <h3>Understand the idea</h3>
+  <p><strong>Mini Project Workflow</strong> should be learned as a connected concept, not as an isolated definition. Begin with the purpose of the topic: Choose a clear problem, collect suitable data, explore it, train a baseline model, evaluate results and explain limitations.. In the wider module, <strong>Model Evaluation and Projects</strong>, notice how this idea connects to the topics before and after it. Write the meaning in your own words, identify the important terms, and explain what problem this concept helps you solve.</p>
+  <h3>Break it into manageable parts</h3>
+  <ol>
+    <li><strong>Purpose:</strong> State what the concept is used for and when it is relevant.</li>
+    <li><strong>Parts or principles:</strong> Separate the topic into its main elements. Define each element and describe how the elements relate to one another.</li>
+    <li><strong>Sequence:</strong> If the topic involves a process, write the steps in order. Record what goes in, what happens at each stage, and what result should come out.</li>
+    <li><strong>Interpretation:</strong> Explain what a correct result looks like and what an unusual result, error or exception may indicate.</li>
+  </ol>
+  <h3>Apply it in a practical situation</h3>
+  <p>Use this topic in a realistic task or scenario from this subject. First describe the requirement in one sentence. Identify the information, tools or rules needed. Work through the task one stage at a time, record your reasoning, and check the final result against the original requirement. Do not skip the checking stage: it is where you catch incomplete work, incorrect assumptions and avoidable errors.</p>
+  <div class="expansion-callout"><strong>Study tip</strong><p>Create a one-page concept sheet for <em>Mini Project Workflow</em>: definition, important terms, a labelled diagram or flow, one worked example, and three points you tend to forget. Update it after practice rather than copying the whole lesson again.</p></div>
+  <h3>Common learning mistakes to avoid</h3>
+  <ul>
+    <li>Memorising a definition without being able to explain it in a new example.</li>
+    <li>Skipping prerequisite ideas and then trying to learn the advanced step by rote.</li>
+    <li>Accepting an answer without checking units, assumptions, evidence, accuracy or the expected output.</li>
+    <li>Reading passively. Pause after each section and recall the main points without looking at the page.</li>
+  </ul>
+  <h3>Check your understanding</h3>
+  <ol class="knowledge-check">
+    <li>Explain <strong>Mini Project Workflow</strong> in two or three sentences without reading the definition.</li>
+    <li>List the main parts, stages or principles and explain how they are connected.</li>
+    <li>Give one practical example and explain how you would check that your work is correct.</li>
+    <li>What is one common mistake a beginner could make, and how would you prevent it?</li>
+  </ol>
+  <p class="lesson-completion"><strong>Before moving on:</strong> You should be able to explain the topic, apply it to a simple situation and answer the four review questions in your own words.</p>
+</div>
+</section>
+
+        </main>
+    </div>
+    <footer class="study-footer"><p>© 2026 GLAMET | Learning Has No Boundaries</p></footer>
+</body>
+</html>

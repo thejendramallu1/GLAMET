@@ -1,0 +1,80 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; background: #f5f6fc; color: #25243a; line-height: 1.7; }
+.study-navbar { min-height: 72px; padding: 15px 5%; background: #fff; display: flex; align-items: center; justify-content: space-between; gap: 20px; box-shadow: 0 2px 14px rgba(25,25,60,.06); }
+.study-brand { color: #5145bd; font-size: 25px; font-weight: 800; letter-spacing: .4px; }
+.study-nav { display: flex; flex-wrap: wrap; gap: 22px; }
+.study-nav a { color: #55536b; text-decoration: none; font-size: 14px; font-weight: 600; }
+.study-nav a:hover, .study-nav a.active { color: #5145bd; }
+.study-heading { padding: 34px 5%; background: linear-gradient(120deg,#263fbd,#6152d8); color: #fff; }
+.study-heading .eyebrow { font-size: 11px; letter-spacing: 1.8px; opacity: .85; font-weight: 700; }
+.study-heading h1 { font-size: clamp(25px,4vw,34px); margin: 7px 0; }
+.study-heading p { max-width: 760px; color: rgba(255,255,255,.88); font-size: 14px; }
+.study-heading .back-link { display: inline-block; margin-top: 14px; color: #fff; font-size: 13px; font-weight: 700; text-decoration: none; }
+.study-layout { width: min(1320px,92%); margin: 28px auto 42px; display: grid; grid-template-columns: 285px minmax(0,1fr); gap: 25px; align-items: start; }
+.topic-sidebar { position: sticky; top: 18px; background: #fff; border: 1px solid #e9e9f2; border-radius: 14px; padding: 20px; box-shadow: 0 5px 20px rgba(25,25,60,.04); }
+.topic-sidebar h2 { font-size: 17px; margin-bottom: 3px; }
+.topic-sidebar .sidebar-subtitle { color: #85849a; font-size: 12px; margin-bottom: 18px; }
+.topic-menu { border-top: 1px solid #eeeef5; padding: 13px 0; }
+.topic-menu summary { cursor: pointer; list-style: none; color: #34334a; font-size: 13px; font-weight: 700; }
+.topic-menu summary::-webkit-details-marker { display: none; }
+.topic-menu summary::after { content: "+"; float: right; color: #6557ca; font-size: 17px; line-height: 1; }
+.topic-menu[open] summary::after { content: "−"; }
+.topic-links { display: grid; gap: 8px; padding: 11px 0 0 10px; }
+.topic-links a { color: #77758c; font-size: 12px; text-decoration: none; }
+.topic-links a:hover { color: #5145bd; }
+.study-content { min-width: 0; }
+.study-intro,.lesson-section { background: #fff; border: 1px solid #e9e9f2; border-radius: 14px; padding: 26px; margin-bottom: 18px; box-shadow: 0 5px 20px rgba(25,25,60,.035); }
+.study-intro h2 { font-size: 20px; margin-bottom: 6px; }
+.study-intro p { color: #77758c; font-size: 14px; }
+.lesson-section { scroll-margin-top: 18px; }
+.lesson-label { color: #6255c7; font-size: 11px; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+.lesson-section h2 { font-size: 21px; margin: 5px 0 10px; color: #28273c; }
+.lesson-section p { color: #656478; font-size: 14px; margin-bottom: 13px; }
+.lesson-section h3 { font-size: 14px; margin: 18px 0 8px; }
+.lesson-section ul { padding-left: 20px; color: #656478; font-size: 14px; }
+.lesson-section pre { overflow-x: auto; background: #20243a; color: #f5f5ff; padding: 17px; border-radius: 9px; margin-top: 10px; font: 13px/1.7 Consolas,"Courier New",monospace; }
+.practice-note { margin-top: 15px; padding: 13px 15px; border-left: 3px solid #6658cf; border-radius: 7px; background: #f3f2ff; color: #4f4b75; font-size: 13px; }
+.study-footer { text-align: center; padding: 20px; color: #88879a; font-size: 12px; }
+@media(max-width:850px) { .study-layout { grid-template-columns: 1fr; } .topic-sidebar { position: static; } }
+@media(max-width:600px) { .study-navbar { align-items: flex-start; flex-direction: column; } .study-nav { gap: 12px; } .study-heading { padding: 27px 5%; } .study-intro,.lesson-section { padding: 19px; } }
+
+
+/* Detailed course roadmap additions */
+.course-roadmap { margin: 22px 0 28px; }
+.roadmap-heading, .study-method, .course-project { background: #fff; border: 1px solid #e9e9f2; border-radius: 14px; padding: 25px; margin-bottom: 18px; box-shadow: 0 5px 20px rgba(25,25,60,.035); }
+.roadmap-heading h2, .study-method h2, .course-project h2 { font-size: 21px; color: #28273c; margin: 5px 0 8px; }
+.roadmap-heading p, .study-method li, .course-project p { color: #656478; font-size: 14px; }
+.roadmap-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-bottom: 18px; }
+.roadmap-card { background: #fff; border: 1px solid #e9e9f2; border-radius: 13px; padding: 21px; box-shadow: 0 5px 20px rgba(25,25,60,.035); }
+.roadmap-card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; color: #6255c7; font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.module-tag { background: #f1f0ff; color: #6255c7; padding: 4px 8px; border-radius: 20px; letter-spacing: 0; font-size: 10px; }
+.roadmap-card h3 { color: #28273c; font-size: 17px; margin: 12px 0; }
+.roadmap-focus, .roadmap-outcome { color: #656478; font-size: 13px; line-height: 1.75; }
+.roadmap-focus strong, .roadmap-task strong, .roadmap-outcome strong { color: #393750; }
+.roadmap-task { margin: 14px 0; padding: 13px 14px; background: #f5f4ff; border-left: 3px solid #6658cf; border-radius: 7px; }
+.roadmap-task p { color: #575472; font-size: 13px; margin-top: 4px; }
+.study-method ol { padding-left: 21px; margin-top: 12px; }
+.study-method li { padding: 5px 0 5px 4px; }
+.project-reminder { margin-top: 14px; padding: 12px 14px; border-radius: 8px; background: #f3f2ff; }
+@media(max-width:700px) { .roadmap-grid { grid-template-columns: 1fr; } .roadmap-heading,.study-method,.course-project,.roadmap-card { padding: 19px; } }
+
+
+/* Expanded course library */
+.deep-stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.deep-stats span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:10px 15px;border-radius:12px;color:inherit}.deep-stats strong{font-weight:800;margin-right:5px}.deep-roadmap{margin:26px 0}.deep-module-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}.deep-module{background:#fff;border:1px solid #e4e8f0;border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(22,34,60,.05)}.deep-module-head,.deep-lesson-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#6257bb;font-size:.76rem;font-weight:800;letter-spacing:.06em}.deep-module h3{margin:12px 0 8px;color:#20243a}.deep-module p{line-height:1.7;color:#5d6475}.deep-module a{display:inline-block;margin-top:8px;color:#5548c8;font-weight:700;text-decoration:none}.deep-lesson{background:#fff;border:1px solid #e7eaf1;border-radius:16px;padding:24px;margin:20px 0;scroll-margin-top:24px}.deep-lesson h4{font-size:1.22rem;color:#20243a;margin:12px 0}.deep-lesson p,.module-review p,.module-review li{line-height:1.8;color:#51596b}.study-callout{background:#f4f2ff;border-left:4px solid #6558d3;border-radius:10px;padding:14px 18px;margin:18px 0}.study-callout p{margin:6px 0 0}.module-review{background:#f8f9fc;border:1px solid #e3e7f0;border-radius:16px;padding:24px;margin:28px 0;scroll-margin-top:24px}.module-review h3{color:#24283b;margin:10px 0}.module-review ul{padding-left:22px}.module-review li{margin:8px 0}.topic-links a{line-height:1.5}.deep-lesson,.module-review{scroll-margin-top:90px}@media(max-width:760px){.deep-module-grid{grid-template-columns:1fr}.deep-lesson,.module-review{padding:18px}.deep-stats{gap:8px}.deep-stats span{font-size:.88rem}}
+
+
+/* Detailed reading notes added to every lesson */
+.lesson-expansion{margin-top:22px;padding:22px;background:#fbfbff;border:1px solid #e8e7f6;border-radius:12px}
+.lesson-expansion .expansion-kicker{font-size:10px;font-weight:800;letter-spacing:1.3px;color:#6255c7;margin-bottom:8px}
+.lesson-expansion h3{font-size:15px;color:#302e4a;margin:18px 0 7px}
+.lesson-expansion p,.lesson-expansion li{font-size:13.5px;line-height:1.85;color:#5d5b72}
+.lesson-expansion ol,.lesson-expansion ul{padding-left:22px;margin:7px 0 12px}
+.lesson-expansion li{padding:3px 0}
+.expansion-callout{margin:16px 0;padding:14px 16px;background:#f0efff;border-left:3px solid #6658cf;border-radius:8px}
+.expansion-callout p{margin:5px 0 0}
+.lesson-completion{margin-top:16px;padding-top:12px;border-top:1px solid #e8e7f2}
+.study-guidance{margin-top:17px;padding:15px 17px;background:#f4f3ff;border-left:3px solid #6558cf;border-radius:8px}
+.study-guidance strong{color:#393750;font-size:13px}
+.study-guidance p{margin:5px 0 0;color:#656478;font-size:13px;line-height:1.8}
+@media(max-width:600px){.lesson-expansion{padding:16px}}

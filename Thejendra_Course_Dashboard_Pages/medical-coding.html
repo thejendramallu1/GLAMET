@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLAMET | Student Portal</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+<style>
+        .all-courses-link { display:inline-block; margin-top:5px; color:#6252d7; font-size:11px; font-weight:bold; }
+        .all-courses-link:hover { text-decoration:underline; }
+    </style>
+</head>
+
+<body>
+
+    
+    <header class="header">
+
+        <div class="brand">
+            <div class="logo"><img class="logo" src="https://res.cloudinary.com/mvtxwaat/image/upload/f_auto/q_auto/Screenshot_2026-12-01_092944.png" alt="GLAMET Logo"></div>
+            <div class="brand-info">
+                <h2>GLAMET</h2>
+                <p>Learning Beyond Limits</p>
+            </div>
+        </div>
+
+        <div class="course-name">
+            <span>My Course</span>
+            <h3>Medical Coding</h3>
+            <a class="all-courses-link" href="courses.html">← All Courses</a>
+        </div>
+
+        <div class="student-profile">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbskvkgxkQVkWUyVn_xcN_ZIqvRCjKZagzP5vkMZpQ6Q&s=10" alt="Student Profile">
+            <div>
+                <h4>Teja Reddy</h4>
+                <p>Student ID: GLM2026001</p>
+            </div>
+            <span class="profile-arrow">⌄</span>
+        </div>
+
+    </header>
+
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h4 class="menu-heading">MAIN MENU</h4>
+
+            <nav>
+                <a href="#dashboard" class="active">▦ Dashboard</a>
+                <a href="#professors">♙ Professors</a>
+                <a href="#classes">▣ Live Classes</a>
+                <a href="tests/medical-coding-test.html">▤ Tests</a>
+                <a href="#schedule">◷ My Schedule</a>
+                <a href="#events">✧ Events</a>
+                <a href="#updates">♢ Announcements</a>
+            </nav>
+
+            <h4 class="menu-heading support-heading">SUPPORT</h4>
+
+            <nav>
+                <a href="#help">⚑ Raise an Issue</a>
+                <a href="#mentor">♧ Live Mentor</a>
+                <a href="#help">? Help Center</a>
+            </nav>
+</aside>
+
+
+        <!-- Dashboard Content -->
+        <main class="content" id="dashboard">
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div>
+                    <p class="welcome-label">STUDENT DASHBOARD</p>
+                    <h1>Welcome to Medical Coding! 👋</h1>
+                    <p>Your Medical Coding learning journey starts here. Learn a little, practise often and keep moving forward.</p>
+                </div>
+
+                <a class="welcome-date learning-space-link" href="study-materials/medical-coding-study.html" aria-label="Open Medical Coding study materials">
+                    <span>YOUR LEARNING SPACE</span>
+                    <h3>GLAMET Academy</h3>
+                    <small>Open study materials →</small>
+                </a>
+            </section>
+
+
+            <!-- Professors -->
+            <section class="section" id="professors">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Meet Your Professors</h2>
+                        <p>Learn from experienced industry professionals.</p>
+                    </div>
+                    <a href="#professors">View All →</a>
+                </div>
+
+                <div class="professor-grid">
+
+                    <article class="professor-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn9ToebcfY0DYKLRbz22JZweRg_QAjpLgpgjgJjQk9NA&s=10" alt="Professor 1">
+                        <div class="professor-details">
+                            <h3>Dr. Meera Rao</h3>
+                            <p class="qualification">MBBS, Medical Coding Trainer</p>
+                            <span>Senior Trainer</span>
+                            <p class="subject">Medical Coding</p>
+                        </div>
+                    </article>
+
+                    <article class="professor-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC0jmuR9BvgiNDuEyaikbhvMP11HGCsn4drpBuzSWlNg&s=10" alt="Professor 2">
+                        <div class="professor-details">
+                            <h3>Ms. Anjali</h3>
+                            <p class="qualification">Subject Specialist and Learning Facilitator</p>
+                            <span>Course Instructor</span>
+                            <p class="subject">Medical Coding</p>
+                        </div>
+                    </article>
+
+                    <article class="professor-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXtfmgnWbVoF7vsfR39rPY9kkjmDxYsYEusc-mEpFWGQ&s=10" alt="Professor 3">
+                        <div class="professor-details">
+                            <h3>Mr. Rahul Verma</h3>
+                            <p class="qualification">Industry Experience and Student Mentoring</p>
+                            <span>Industry Mentor</span>
+                            <p class="subject">Medical Coding</p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- Today's Activities -->
+            <section class="section">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Today's Activities</h2>
+                        <p>Stay updated with your daily learning activities.</p>
+                    </div>
+                </div>
+
+                <div class="activity-grid">
+
+                    <!-- Live Classes -->
+                    <article class="activity-card live-card" id="classes">
+                        <div class="activity-top">
+                            <span class="activity-icon">▣</span>
+                            <span class="status live-status">LIVE SESSION</span>
+                        </div>
+
+                        <h3>Today's Live Classes</h3>
+                        <p>Learn directly from your professors.</p>
+
+                        <div class="class-info">
+                            <h4>ICD-10-CM Coding Fundamentals</h4>
+                            <p>Faculty: Ms. Anjali</p>
+                            <p>Time: 10:00 AM - 11:30 AM</p>
+                        </div>
+
+                        <a href="https://zoom.us/" target="_blank"
+                           rel="noopener noreferrer" class="primary-button">
+                            Join Live Class →
+                        </a>
+                    </article>
+
+
+                    <!-- Schedule -->
+                    <article class="activity-card" id="schedule">
+                        <div class="activity-top">
+                            <span class="activity-icon purple-icon">◷</span>
+                            <span class="status upcoming-status">TODAY</span>
+                        </div>
+
+                        <h3>My Schedule</h3>
+                        <p>Your daily learning timetable.</p>
+
+                        <div class="schedule-item">
+                            <span>10:00 AM</span>
+                            <div>
+                                <h4>Medical Terminology</h4>
+                                <p>Live Class</p>
+                            </div>
+                        </div>
+
+                        <div class="schedule-item">
+                            <span>12:00 PM</span>
+                            <div>
+                                <h4>ICD-10-CM Practice</h4>
+                                <p>Practice Session</p>
+                            </div>
+                        </div>
+
+                        <div class="schedule-item">
+                            <span>02:00 PM</span>
+                            <div>
+                                <h4>Case Documentation</h4>
+                                <p>Recorded Class</p>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- Events -->
+                    <article class="activity-card" id="events">
+                        <div class="activity-top">
+                            <span class="activity-icon orange-icon">✧</span>
+                            <span class="status event-status">UPCOMING</span>
+                        </div>
+
+                        <h3>Upcoming Events</h3>
+                        <p>Explore opportunities beyond classes.</p>
+
+                        <div class="event-item">
+                            <div class="event-date">
+                                <strong>05</strong>
+                                <span>DEC</span>
+                            </div>
+                            <div>
+                                <h4>Medical Coding Case Workshop</h4>
+                                <p>10:00 AM | Online</p>
+                            </div>
+                        </div>
+
+                        <div class="event-item">
+                            <div class="event-date">
+                                <strong>10</strong>
+                                <span>DEC</span>
+                            </div>
+                            <div>
+                                <h4>Coding Accuracy Practice</h4>
+                                <p>02:00 PM | Online</p>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- Announcements -->
+                    <article class="activity-card" id="updates">
+                        <div class="activity-top">
+                            <span class="activity-icon green-icon">♢</span>
+                            <span class="status update-status">UPDATES</span>
+                        </div>
+
+                        <h3>Latest Announcements</h3>
+                        <p>Important news from GLAMET.</p>
+
+                        <div class="announcement">
+                            <span class="announcement-dot"></span>
+                            <div>
+                                <h4>Coding Practice</h4>
+                                <p>Work through the sample case and identify the correct code.</p>
+                            </div>
+                        </div>
+
+                        <div class="announcement">
+                            <span class="announcement-dot"></span>
+                            <div>
+                                <h4>Reference Material</h4>
+                                <p>Review the coding guidelines before the next session.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- Student Support -->
+            <section class="section support-section" id="help">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Student Support Center</h2>
+                        <p>We are here to make your learning experience better.</p>
+                    </div>
+                </div>
+
+                <div class="support-grid">
+
+                    <!-- Raise Issue -->
+                    <article class="support-card">
+                        <div class="support-icon">⚑</div>
+
+                        <h3>Raise an Issue</h3>
+                        <p>
+                            Facing any problem with classes, assignments,
+                            payments or your account? Let us know.
+                        </p>
+
+                        <form action="#issue-success" method="get">
+
+                            <label for="issue-type">Issue Category</label>
+
+                            <select id="issue-type" name="issue" required>
+                                <option value="" disabled selected>Select Issue</option>
+                                <option>Technical Problem</option>
+                                <option>Class Related Issue</option>
+                                <option>Assignment Related</option>
+                                <option>Payment Issue</option>
+                                <option>Other</option>
+                            </select>
+
+                            <label for="issue-description">Describe Your Issue</label>
+
+                            <textarea id="issue-description"
+                                      name="description"
+                                      placeholder="Explain your problem here..."
+                                      rows="3" required></textarea>
+
+                            <button type="submit" class="primary-button">
+                                Submit Issue →
+                            </button>
+
+                        </form>
+
+                            <div class="issue-success-card" id="issue-success" role="status" aria-live="polite">
+                                <div class="issue-success-icon">✓</div>
+                                <div>
+                                    <h4>Issue Submitted Successfully!</h4>
+                                    <p>Your issue has been registered successfully. Our support team will review it and get back to you as soon as possible.</p>
+                                </div>
+                            </div>
+                    </article>
+
+
+                    <!-- Live Mentor -->
+                    <article class="support-card mentor-card" id="mentor">
+
+                        <div class="mentor-content">
+                            <span class="mentor-tag">PERSONAL GUIDANCE</span>
+
+                            <h2>Need Help with Your Doubts?</h2>
+
+                            <p>
+                                Connect with our expert mentors through
+                                live Zoom sessions and get your questions
+                                answered.
+                            </p>
+
+                            <ul>
+                                <li>One-to-one doubt clarification</li>
+                                <li>Career and technical guidance</li>
+                                <li>Personal learning support</li>
+                            </ul>
+
+                            <a href="https://zoom.us/" target="_blank"
+                               rel="noopener noreferrer"
+                               class="mentor-button">
+                                Join Mentor Session →
+                            </a>
+                        </div>
+
+                        <div class="mentor-illustration">
+                            <div class="mentor-circle">👨‍🏫</div>
+                            <span>Expert Mentor Support</span>
+                        </div>
+
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>© 2026 GLAMET. All Rights Reserved.</p>
+                <p>Learn • Grow • Achieve</p>
+            </footer>
+
+        </main>
+
+    </div>
+</body>
+</html>

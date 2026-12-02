@@ -1,0 +1,949 @@
+
+/* ==============================
+   GLOBAL STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f6f7fc;
+    color: #252b42;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+/* ==============================
+   HEADER
+================================= */
+
+.header {
+    height: 85px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 35px;
+    border-bottom: 1px solid #eeeeF4;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #5546df, #8464f5);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.brand-info h2 {
+    color: #5143cf;
+    font-size: 23px;
+    letter-spacing: 1px;
+}
+
+.brand-info p {
+    color: #9295a8;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.course-name {
+    margin-left: 40px;
+}
+
+.course-name span {
+    font-size: 12px;
+    color: #9295a8;
+}
+
+.course-name h3 {
+    font-size: 15px;
+    margin-top: 4px;
+}
+
+.student-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.student-profile img {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.student-profile h4 {
+    font-size: 14px;
+}
+
+.student-profile p {
+    font-size: 11px;
+    color: #9295a8;
+    margin-top: 4px;
+}
+
+.profile-arrow {
+    color: #777;
+}
+
+
+/* ==============================
+   MAIN LAYOUT
+================================= */
+
+.main-layout {
+    display: flex;
+    min-height: calc(100vh - 85px);
+}
+
+
+/* ==============================
+   SIDEBAR
+================================= */
+
+.sidebar {
+    width: 245px;
+    background: #ffffff;
+    padding: 30px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.menu-heading {
+    color: #a2a4b5;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 0 12px;
+    margin-bottom: 15px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar nav a {
+    padding: 13px 14px;
+    border-radius: 9px;
+    color: #73778d;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #f0efff;
+    color: #5b4cdd;
+}
+
+.support-heading {
+    margin-top: 35px;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 45px;
+}
+
+.upgrade-card {
+    background: #f1efff;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.upgrade-card h4 {
+    color: #5143cf;
+    font-size: 14px;
+}
+
+.upgrade-card p {
+    font-size: 12px;
+    color: #77758c;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.upgrade-card a {
+    font-size: 12px;
+    color: #5143cf;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   MAIN CONTENT
+================================= */
+
+.content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.welcome-section {
+    background: linear-gradient(110deg, #5143cf, #8a69ef);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.welcome-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    opacity: 0.8;
+    margin-bottom: 10px;
+}
+
+.welcome-section h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.welcome-section p {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.welcome-date {
+    background: rgba(255,255,255,0.15);
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.welcome-date span {
+    font-size: 10px;
+    opacity: 0.8;
+}
+
+.welcome-date h3 {
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+
+/* ==============================
+   SECTION HEADINGS
+================================= */
+
+.section {
+    margin-bottom: 35px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: #999caf;
+}
+
+.section-heading > a {
+    font-size: 13px;
+    color: #5b4cdd;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   PROFESSOR CARDS
+================================= */
+
+.professor-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.professor-card {
+    background: #ffffff;
+    border: 1px solid #eeeef4;
+    border-radius: 13px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+}
+
+.professor-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(50, 40, 100, 0.08);
+}
+
+.professor-card img {
+    width: 75px;
+    height: 85px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.professor-details h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.qualification {
+    font-size: 11px;
+    color: #85899d;
+    margin-bottom: 6px;
+}
+
+.professor-details span {
+    font-size: 10px;
+    background: #efedff;
+    color: #6252d7;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+
+.subject {
+    font-size: 11px;
+    color: #777b8f;
+    margin-top: 10px;
+}
+
+
+/* ==============================
+   ACTIVITY CARDS
+================================= */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.activity-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 13px;
+    border: 1px solid #eeeef4;
+}
+
+.activity-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    background: #e9f1ff;
+    color: #3778dc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.purple-icon {
+    background: #efedff;
+    color: #6856dc;
+}
+
+.orange-icon {
+    background: #fff1e5;
+    color: #e68c3d;
+}
+
+.green-icon {
+    background: #e7f9ee;
+    color: #36a66a;
+}
+
+.status {
+    font-size: 10px;
+    font-weight: bold;
+    padding: 6px 9px;
+    border-radius: 5px;
+}
+
+.live-status {
+    background: #ffe9e9;
+    color: #e14e4e;
+}
+
+.upcoming-status {
+    background: #efedff;
+    color: #6252d7;
+}
+
+.event-status {
+    background: #fff1e5;
+    color: #d98535;
+}
+
+.update-status {
+    background: #e7f9ee;
+    color: #36a66a;
+}
+
+.activity-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.activity-card > p {
+    color: #9699aa;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.class-info {
+    background: #f7f7ff;
+    padding: 15px;
+    border-radius: 9px;
+    margin-bottom: 18px;
+}
+
+.class-info h4 {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.class-info p {
+    font-size: 11px;
+    color: #85899d;
+    margin-top: 6px;
+}
+
+.primary-button {
+    display: inline-block;
+    border: none;
+    background: #6252d7;
+    color: white;
+    padding: 11px 17px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: #4939bd;
+}
+
+
+/* ==============================
+   SCHEDULE
+================================= */
+
+.schedule-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f5;
+    padding: 12px 0;
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+}
+
+.schedule-item > span {
+    min-width: 75px;
+    font-size: 11px;
+    color: #6252d7;
+    font-weight: bold;
+}
+
+.schedule-item h4 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.schedule-item p {
+    font-size: 11px;
+    color: #999caf;
+}
+
+
+/* ==============================
+   EVENTS
+================================= */
+
+.event-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.event-date {
+    background: #fff1e5;
+    color: #db853a;
+    width: 48px;
+    height: 52px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.event-date strong {
+    font-size: 18px;
+}
+
+.event-date span {
+    font-size: 10px;
+}
+
+.event-item h4 {
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.event-item p {
+    font-size: 11px;
+    color: #999caf;
+}
+
+
+/* ==============================
+   ANNOUNCEMENTS
+================================= */
+
+.announcement {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.announcement-dot {
+    width: 9px;
+    height: 9px;
+    background: #6252d7;
+    border-radius: 50%;
+    margin-top: 4px;
+    flex-shrink: 0;
+}
+
+.announcement h4 {
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.announcement p {
+    color: #9295a8;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* ==============================
+   STUDENT SUPPORT
+================================= */
+
+.support-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.support-card {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #eeeef4;
+    border-radius: 13px;
+}
+
+.support-icon {
+    width: 45px;
+    height: 45px;
+    background: #efedff;
+    color: #6252d7;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.support-card h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.support-card > p {
+    color: #9295a8;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.support-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.support-card label {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.support-card select,
+.support-card textarea {
+    border: 1px solid #e7e7ef;
+    border-radius: 7px;
+    padding: 12px;
+    margin-bottom: 16px;
+    outline: none;
+    font-size: 12px;
+    background: #fafaff;
+    color: #555;
+    width: 100%;
+}
+
+.support-card textarea {
+    resize: vertical;
+}
+
+.support-card form button {
+    align-self: flex-start;
+}
+
+
+/* ==============================
+   MENTOR CARD
+================================= */
+
+.mentor-card {
+    background: linear-gradient(135deg, #5143cf, #8465ed);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.mentor-content {
+    flex: 1;
+}
+
+.mentor-tag {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #ddd7ff;
+}
+
+.mentor-card h2 {
+    font-size: 22px;
+    line-height: 1.4;
+    margin: 15px 0;
+}
+
+.mentor-card p {
+    font-size: 12px;
+    color: #e0dcff;
+    line-height: 1.7;
+}
+
+.mentor-card ul {
+    list-style: none;
+    margin: 18px 0;
+}
+
+.mentor-card li {
+    font-size: 11px;
+    margin-bottom: 10px;
+}
+
+.mentor-card li::before {
+    content: "✓ ";
+    color: #c7ffdb;
+    font-weight: bold;
+}
+
+.mentor-button {
+    display: inline-block;
+    background: white;
+    color: #5143cf;
+    padding: 12px 15px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.mentor-illustration {
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.mentor-circle {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+.mentor-illustration span {
+    font-size: 10px;
+    color: #e0dcff;
+}
+
+
+/* ==============================
+   FOOTER
+================================= */
+
+.footer {
+    border-top: 1px solid #eaeaf0;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #999caf;
+    font-size: 11px;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 200px;
+    }
+
+    .content {
+        padding: 22px;
+    }
+
+    .professor-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .professor-card:last-child {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 12px 18px;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .course-name {
+        display: none;
+    }
+
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .sidebar nav a {
+        white-space: nowrap;
+        font-size: 12px;
+    }
+
+    .menu-heading,
+    .sidebar-bottom {
+        display: none;
+    }
+
+    .support-heading {
+        display: none;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    .welcome-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .professor-grid,
+    .activity-grid,
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .professor-card:last-child {
+        grid-column: auto;
+    }
+
+    .mentor-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mentor-illustration {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .student-profile img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .student-profile h4 {
+        font-size: 12px;
+    }
+
+    .student-profile p {
+        font-size: 9px;
+    }
+
+    .brand-info h2 {
+        font-size: 19px;
+    }
+
+    .welcome-section h1 {
+        font-size: 21px;
+    }
+
+    .professor-card {
+        padding: 14px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Clickable GLAMET Academy learning-space card */
+.learning-space-link {
+    display: block;
+    min-width: 190px;
+    color: inherit;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+.learning-space-link:hover {
+    background: rgba(255, 255, 255, 0.23);
+    transform: translateY(-2px);
+}
+.learning-space-link small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+
+/* Inline issue submission confirmation card */
+.issue-success-card {
+    display: none;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 18px;
+    padding: 16px 18px;
+    border: 1px solid #ccebd8;
+    border-radius: 12px;
+    background: #f0fbf4;
+    text-align: left;
+}
+
+.issue-success-card:target {
+    display: flex;
+}
+
+.issue-success-card .issue-success-icon {
+    display: flex;
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #d8f4e3;
+    color: #16834b;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.issue-success-card h4 {
+    margin: 0 0 5px;
+    color: #17663d;
+    font-size: 15px;
+}
+
+.issue-success-card p {
+    margin: 0;
+    color: #496657;
+    font-size: 13px;
+    line-height: 1.6;
+}

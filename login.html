@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GLAMET | Student Login</title>
+
+    <link rel="stylesheet" href="login.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <!-- LEFT LOGIN SECTION -->
+
+        <div class="login-section">
+
+            <!-- LOGO -->
+
+            <div class="logo">
+                <img src="https://res.cloudinary.com/mvtxwaat/image/upload/v1796097625/Screenshot_2026-12-01_092944.png" alt="GLAMET Logo">
+            </div>
+
+
+            <!-- SCREEN CONTROLLERS -->
+
+            <input type="radio" name="screen" id="login-screen" checked>
+            <input type="radio" name="screen" id="forgot-screen">
+            <input type="radio" name="screen" id="reset-screen">
+            <input type="radio" name="screen" id="register-screen">
+            <input type="radio" name="screen" id="greeting-screen">
+
+
+            <div class="form-container">
+
+
+                <!-- LOGIN SCREEN -->
+
+                <div class="form-view login-view">
+
+                    <div class="login-heading">
+
+                        <h1>Student <span>Login</span></h1>
+
+                        <p>
+                            Hey! Enter your details to sign into your account.
+                        </p>
+
+                    </div>
+
+
+                    <div class="divider">
+                        <span></span>
+                        <p>SIGN IN</p>
+                        <span></span>
+                    </div>
+
+
+                    <form action="home.html" method="get">
+
+                        <div class="input-group">
+
+                            <span class="input-icon">♙</span>
+
+                            <input type="text"
+                                placeholder="Enter your username"
+                                required>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <span class="input-icon">🔒</span>
+
+                            <input type="password"
+                                placeholder="Enter your password"
+                                required>
+
+                        </div>
+
+
+                        <!-- FORGOT PASSWORD -->
+
+                        <div class="options">
+
+                            <label for="forgot-screen">
+                                Forgot Password?
+                            </label>
+
+                        </div>
+
+
+                        <button type="submit" class="login-btn">
+                            LOGIN
+                        </button>
+
+                    </form>
+
+
+                    <div class="register">
+
+                        <p>
+                            Not registered yet?
+
+                            <label for="register-screen">
+                                Create an account
+                            </label>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- FORGOT PASSWORD SCREEN -->
+
+<div class="form-view forgot-view">
+
+    <div class="login-heading">
+
+        <h1>Forgot <span>Password?</span></h1>
+
+        <p>
+            Enter your username to reset your password.
+        </p>
+
+    </div>
+
+    <form action="#" method="post">
+
+        <div class="input-group">
+
+            <span class="input-icon">♙</span>
+
+            <input type="text"
+                placeholder="Enter your username"
+                required>
+
+        </div>
+
+        <label for="reset-screen" class="login-btn button-link">
+            GET PASSCODE
+        </label>
+
+    </form>
+
+    <div class="register">
+
+        <p>
+            Remember your password?
+
+            <label for="login-screen">
+                Back to Login
+            </label>
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- CREATE NEW PASSWORD SCREEN -->
+
+<div class="form-view reset-view">
+
+    <div class="login-heading">
+
+        <h1>Reset <span>Password</span></h1>
+
+        <p>
+            Create a new password for your GLAMET account.
+        </p>
+
+    </div>
+
+    <form action="#" method="post">
+
+        <div class="input-group">
+
+            <span class="input-icon">🔒</span>
+
+            <input type="password"
+                placeholder="Create new password"
+                required>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <span class="input-icon">🔒</span>
+
+            <input type="password"
+                placeholder="Confirm new password"
+                required>
+
+        </div>
+
+
+        <label for="login-screen" class="login-btn button-link">
+            SUBMIT
+        </label>
+
+    </form>
+
+    <div class="register">
+
+        <p>
+            Remember your password?
+
+            <label for="login-screen">
+                Back to Login
+            </label>
+        </p>
+
+    </div>
+
+</div>
+
+                <!-- CREATE ACCOUNT SCREEN -->
+
+                <div class="form-view register-view">
+
+                    <div class="login-heading">
+
+                        <h1>Create <span>Account</span></h1>
+
+                        <p>
+                            Join GLAMET and start your learning journey.
+                        </p>
+
+                    </div>
+
+
+                    <form action="#" method="post">
+
+                        <div class="input-group">
+
+                            <span class="input-icon">♙</span>
+
+                            <input type="text"
+                                placeholder="Enter your name"
+                                required>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <span class="input-icon">♙</span>
+
+                            <input type="text"
+                                placeholder="Create username"
+                                required>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <span class="input-icon">✉</span>
+
+                            <input type="email"
+                                placeholder="Enter your email"
+                                required>
+
+                        </div>
+
+
+                        <div class="input-group">
+
+                            <span class="input-icon">🔒</span>
+
+                            <input type="password"
+                                placeholder="Create password"
+                                required>
+
+                        </div>
+
+
+                        <label for="greeting-screen" class="login-btn button-link">
+                            CREATE ACCOUNT
+                        </label>
+
+                    </form>
+
+
+                    <div class="register">
+
+                        <p>
+                            Already have an account?
+
+                            <label for="login-screen">
+                                Login
+                            </label>
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- GREETING SCREEN -->
+
+                <div class="form-view greeting-view">
+
+                    <div class="greeting-content">
+
+                        <div class="success-icon">
+                            ✓
+                        </div>
+
+
+                        <h1>
+                            Welcome to
+                            <span>GLAMET!</span>
+                        </h1>
+
+
+                        <p>
+                            Your account journey starts here.
+                            We're excited to have you as part of
+                            our learning community.
+                        </p>
+
+
+                        <h3>
+                            Let's make learning extraordinary!
+                        </h3>
+
+
+                        <label for="login-screen" class="login-btn button-link">
+                            CONTINUE TO LOGIN
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- RIGHT WELCOME SECTION -->
+
+        <div class="welcome-section">
+
+            <div class="welcome-content">
+
+                <h1>Welcome</h1>
+
+                <h2>to GLAMET</h2>
+
+                <p>
+                    Discover where excellence in education begins.
+                    Our dedicated team and innovative programs
+                    empower students to excel academically and
+                    personally. Join us for an inspiring
+                    educational journey!
+                </p>
+
+            </div>
+
+
+            <!-- EDUCATION ILLUSTRATION -->
+
+            <div class="education-illustration">
+
+                <div class="books">
+
+                    <div class="book book-one"></div>
+
+                    <div class="book book-two"></div>
+
+                    <div class="book book-three"></div>
+
+                    <div class="open-book">
+                        📖
+                    </div>
+
+                </div>
+
+
+                <div class="study-items">
+
+                    <span>☕</span>
+                    <span>👓</span>
+                    <span>🌱</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- SLIDER DOTS -->
+
+            <div class="slider-dots">
+
+                <span class="active"></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <div class="tagline">
+                Your Learning Journey Starts Here.
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -80,6 +80,7 @@ body {
     object-fit: contain;
 
     transition: transform 0.4s ease;
+    border-radius: 50px;
 
 }
 

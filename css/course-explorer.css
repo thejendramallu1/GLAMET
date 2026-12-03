@@ -19,6 +19,38 @@ body {
     padding: 18px 8%;
     background: #10152f;
 }
+header {
+    background-color:  #19002f;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bolder;
+}
+.brand {
+    color: white;
+    font-size: 34px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: #e6a5ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 28px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e3aaff;
+}
+
 
 .logo {
     font-size: 29px;

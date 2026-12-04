@@ -191,23 +191,6 @@
         <p>Learn Today, Lead Tomorrow.</p>
         <p>© 2026 GLAMET. All Rights Reserved.</p>
     </footer>
-
-    <script>
-        const contactForm = document.getElementById("contactForm");
-        const successMessage = document.getElementById("successMessage");
-
-        contactForm.addEventListener("submit", function (event) {
-            event.preventDefault();
-
-            if (!contactForm.checkValidity()) {
-                contactForm.reportValidity();
-                return;
-            }
-
-            successMessage.hidden = false;
-            contactForm.reset();
-        });
-    </script>
 </body>
 
 </html>

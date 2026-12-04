@@ -1,55 +1,461 @@
-/* GLAMET assessment pages */
-.test-page { background:#f5f6fc; color:#25243a; min-height:100vh; }
-.test-navbar { background:#fff; padding:18px 6%; display:flex; justify-content:space-between; align-items:center; gap:20px; box-shadow:0 2px 12px rgba(0,0,0,.06); }
-.test-navbar h2 { color:#6554c0; font-size:27px; }
-.test-navbar nav { display:flex; flex-wrap:wrap; gap:24px; }
-.test-navbar nav a { color:#444; text-decoration:none; font-weight:700; font-size:14px; }
-.test-navbar nav a:hover,.test-navbar nav a.active { color:#6554c0; }
-.test-container { width:90%; max-width:1050px; margin:32px auto 45px; }
-.test-welcome { text-align:center; padding:34px 15px; }
-.test-welcome .tag { color:#6554c0; font-size:12px; font-weight:800; letter-spacing:2px; }
-.test-welcome h1 { font-size:clamp(27px,4vw,36px); margin:8px 0; color:#25243a; }
-.test-welcome p { color:#777; }
-.test-card { background:#fff; padding:34px; border-radius:14px; box-shadow:0 5px 20px rgba(0,0,0,.05); }
-.test-status { display:inline-block; background:#e4f7eb; color:#20834c; padding:6px 14px; border-radius:20px; font-size:11px; font-weight:800; }
-.test-card h2 { margin:19px 0 8px; font-size:24px; }
-.test-description { color:#777; font-size:14px; }
-.test-info { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:25px 0; padding:20px 0; border-top:1px solid #eeeef4; border-bottom:1px solid #eeeef4; }
-.test-info div { text-align:center; }
-.test-info strong { display:block; color:#6554c0; font-size:22px; }
-.test-info span { color:#777; font-size:12px; }
-.test-card h3 { margin:20px 0 9px; font-size:16px; }
-.test-instructions { padding-left:21px; color:#666; font-size:14px; }
-.test-instructions li { margin:7px 0; }
-.test-button { display:inline-block; margin-top:24px; padding:12px 23px; background:#6554c0; color:#fff; text-decoration:none; border-radius:7px; font-size:14px; font-weight:700; }
-.test-button:hover { background:#5142a8; }
-.test-tips { margin-top:22px; padding:23px 26px; background:#eeedfa; border-radius:12px; }
-.test-tips h2 { font-size:18px; margin-bottom:5px; }
-.test-tips p { color:#6e6b83; font-size:14px; }
-.test-footer { text-align:center; padding:20px; color:#888; font-size:12px; }
-.exam-heading { text-align:center; padding:28px 10px; }
-.exam-heading h1 { font-size:30px; margin-bottom:7px; }
-.exam-heading p { color:#777; }
-.exam-details { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:14px; }
-.exam-details span { background:#eeedfa; color:#5548a8; padding:7px 13px; border-radius:20px; font-size:12px; font-weight:700; }
-.exam-question { background:#fff; padding:24px; margin:16px 0; border-radius:12px; box-shadow:0 4px 16px rgba(0,0,0,.04); }
-.exam-question .question-number { color:#6554c0; font-size:12px; font-weight:800; margin-bottom:8px; }
-.exam-question h3 { font-size:17px; margin-bottom:15px; }
-.exam-option { display:block; padding:9px 11px; margin:8px 0; background:#f8f8fc; border:1px solid #eeeef5; border-radius:7px; color:#555; font-size:14px; }
-.exam-option input { margin-right:9px; accent-color:#6554c0; }
-.exam-note { padding:15px 17px; background:#eeedfa; border-radius:9px; color:#5c5685; font-size:13px; margin-top:20px; }
-@media(max-width:700px){ .test-navbar{align-items:flex-start;flex-direction:column;} .test-info{grid-template-columns:repeat(2,1fr);} .test-card{padding:23px;} .test-container{width:92%;} }
+
+/* ==============================
+   1. GENERAL TEST PAGE STYLING
+============================== */
+
+.test-page {
+    background: #f5f6fc;
+    color: #25243a;
+    min-height: 100vh;
+}
 
 
-/* Finish Test button and answer-reference page */
-.finish-test-form { margin: 22px 0 0; }
-.finish-test-form .test-button { border: 0; cursor: pointer; font: inherit; }
-.result-banner { background:#fff; border-radius:14px; padding:30px; text-align:center; box-shadow:0 5px 20px rgba(0,0,0,.05); }
-.result-banner .result-label { color:#6554c0; font-size:12px; font-weight:800; letter-spacing:1.5px; }
-.result-banner h1 { font-size:30px; margin:8px 0; }
-.result-banner p { color:#777; font-size:14px; }
-.answer-reference { background:#fff; border-radius:12px; padding:22px; margin:15px 0; box-shadow:0 4px 16px rgba(0,0,0,.04); }
-.answer-reference h3 { font-size:16px; margin-bottom:8px; }
-.answer-reference p { color:#666; font-size:14px; margin:5px 0; }
-.answer-correct { display:inline-block; color:#20834c; background:#e4f7eb; border-radius:6px; padding:5px 9px; font-weight:700; font-size:13px; }
-.result-note { margin:18px 0; padding:15px 18px; background:#eeedfa; border-radius:9px; color:#5c5685; font-size:13px; }
+/* ==============================
+   2. TEST NAVIGATION BAR
+============================== */
+
+.test-navbar {
+    background: #fff;
+    padding: 18px 6%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, .06);
+}
+
+.test-navbar h2 {
+    color: #6554c0;
+    font-size: 27px;
+}
+
+.test-navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.test-navbar nav a {
+    color: #444;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.test-navbar nav a:hover,
+.test-navbar nav a.active {
+    color: #6554c0;
+}
+
+
+/* ==============================
+   3. MAIN TEST CONTAINER
+============================== */
+
+.test-container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 32px auto 45px;
+}
+
+
+/* ==============================
+   4. TEST WELCOME SECTION
+============================== */
+
+.test-welcome {
+    text-align: center;
+    padding: 34px 15px;
+}
+
+.test-welcome .tag {
+    color: #6554c0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.test-welcome h1 {
+    font-size: clamp(27px, 4vw, 36px);
+    margin: 8px 0;
+    color: #25243a;
+}
+
+.test-welcome p {
+    color: #777;
+}
+
+
+/* ==============================
+   5. TEST INFORMATION CARD
+============================== */
+
+.test-card {
+    background: #fff;
+    padding: 34px;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+}
+
+.test-status {
+    display: inline-block;
+    background: #e4f7eb;
+    color: #20834c;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.test-card h2 {
+    margin: 19px 0 8px;
+    font-size: 24px;
+}
+
+.test-description {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   6. TEST DETAILS
+============================== */
+
+.test-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+
+    margin: 25px 0;
+    padding: 20px 0;
+
+    border-top: 1px solid #eeeef4;
+    border-bottom: 1px solid #eeeef4;
+}
+
+.test-info div {
+    text-align: center;
+}
+
+.test-info strong {
+    display: block;
+    color: #6554c0;
+    font-size: 22px;
+}
+
+.test-info span {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   7. TEST INSTRUCTIONS
+============================== */
+
+.test-card h3 {
+    margin: 20px 0 9px;
+    font-size: 16px;
+}
+
+.test-instructions {
+    padding-left: 21px;
+    color: #666;
+    font-size: 14px;
+}
+
+.test-instructions li {
+    margin: 7px 0;
+}
+
+
+/* ==============================
+   8. TEST START BUTTON
+============================== */
+
+.test-button {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 23px;
+
+    background: #6554c0;
+    color: #fff;
+
+    text-decoration: none;
+    border-radius: 7px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.test-button:hover {
+    background: #5142a8;
+}
+
+
+/* ==============================
+   9. TEST TIPS SECTION
+============================== */
+
+.test-tips {
+    margin-top: 22px;
+    padding: 23px 26px;
+
+    background: #eeedfa;
+    border-radius: 12px;
+}
+
+.test-tips h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.test-tips p {
+    color: #6e6b83;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   10. TEST PAGE FOOTER
+============================== */
+
+.test-footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   11. EXAM HEADING
+============================== */
+
+.exam-heading {
+    text-align: center;
+    padding: 28px 10px;
+}
+
+.exam-heading h1 {
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+.exam-heading p {
+    color: #777;
+}
+
+.exam-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.exam-details span {
+    background: #eeedfa;
+    color: #5548a8;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   12. EXAM QUESTIONS
+============================== */
+
+.exam-question {
+    background: #fff;
+    padding: 24px;
+    margin: 16px 0;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .04);
+}
+
+.exam-question .question-number {
+    color: #6554c0;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.exam-question h3 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+
+/* ==============================
+   13. EXAM ANSWER OPTIONS
+============================== */
+
+.exam-option {
+    display: block;
+    padding: 9px 11px;
+    margin: 8px 0;
+
+    background: #f8f8fc;
+    border: 1px solid #eeeef5;
+    border-radius: 7px;
+
+    color: #555;
+    font-size: 14px;
+}
+
+.exam-option input {
+    margin-right: 9px;
+    accent-color: #6554c0;
+}
+
+
+/* ==============================
+   14. EXAM NOTE
+============================== */
+
+.exam-note {
+    padding: 15px 17px;
+    background: #eeedfa;
+    border-radius: 9px;
+
+    color: #5c5685;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+
+/* ==============================
+   15. FINISH TEST SECTION
+============================== */
+
+.finish-test-form {
+    margin: 22px 0 0;
+}
+
+.finish-test-form .test-button {
+    border: 0;
+    cursor: pointer;
+    font: inherit;
+}
+
+
+/* ==============================
+   16. TEST RESULT BANNER
+============================== */
+
+.result-banner {
+    background: #fff;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+}
+
+.result-banner .result-label {
+    color: #6554c0;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.result-banner h1 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.result-banner p {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   17. ANSWER REFERENCE SECTION
+============================== */
+
+.answer-reference {
+    background: #fff;
+    border-radius: 12px;
+    padding: 22px;
+    margin: 15px 0;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .04);
+}
+
+.answer-reference h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.answer-reference p {
+    color: #666;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+
+/* ==============================
+   18. CORRECT ANSWER LABEL
+============================== */
+
+.answer-correct {
+    display: inline-block;
+    color: #20834c;
+    background: #e4f7eb;
+
+    border-radius: 6px;
+    padding: 5px 9px;
+
+    font-weight: 700;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   19. RESULT NOTE
+============================== */
+
+.result-note {
+    margin: 18px 0;
+    padding: 15px 18px;
+
+    background: #eeedfa;
+    border-radius: 9px;
+
+    color: #5c5685;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   20. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 700px) {
+
+    .test-navbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .test-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .test-card {
+        padding: 23px;
+    }
+
+    .test-container {
+        width: 92%;
+    }
+}

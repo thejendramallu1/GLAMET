@@ -1,8 +1,4 @@
 
-/* ==============================
-   1. GENERAL PAGE STYLING
-============================== */
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -19,12 +15,6 @@ body {
     color: #25243a;
     line-height: 1.7;
 }
-
-
-/* ==============================
-   2. NAVIGATION BAR
-============================== */
-
 .study-navbar {
     min-height: 72px;
     padding: 15px 5%;
@@ -63,11 +53,6 @@ body {
     color: #5145bd;
 }
 
-
-/* ==============================
-   3. STUDY PAGE HEADER
-============================== */
-
 .study-heading {
     padding: 34px 5%;
     background: linear-gradient(120deg, #263fbd, #6152d8);
@@ -101,11 +86,6 @@ body {
     text-decoration: none;
 }
 
-
-/* ==============================
-   4. MAIN STUDY PAGE LAYOUT
-============================== */
-
 .study-layout {
     width: min(1320px, 92%);
     margin: 28px auto 42px;
@@ -115,12 +95,6 @@ body {
     gap: 25px;
     align-items: start;
 }
-
-
-/* ==============================
-   5. TOPIC SIDEBAR
-============================== */
-
 .topic-sidebar {
     position: sticky;
     top: 18px;
@@ -189,11 +163,6 @@ body {
 .topic-links a:hover {
     color: #5145bd;
 }
-
-
-/* ==============================
-   6. STUDY CONTENT AREA
-============================== */
 
 .study-content {
     min-width: 0;
@@ -266,10 +235,6 @@ body {
 }
 
 
-/* ==============================
-   7. PRACTICE NOTE
-============================== */
-
 .practice-note {
     margin-top: 15px;
     padding: 13px 15px;
@@ -283,21 +248,12 @@ body {
 }
 
 
-/* ==============================
-   8. STUDY PAGE FOOTER
-============================== */
-
 .study-footer {
     text-align: center;
     padding: 20px;
     color: #88879a;
     font-size: 12px;
 }
-
-
-/* ==============================
-   9. COURSE ROADMAP
-============================== */
 
 .course-roadmap {
     margin: 22px 0 28px;
@@ -417,11 +373,6 @@ body {
     background: #f3f2ff;
 }
 
-
-/* ==============================
-   10. EXPANDED COURSE LIBRARY
-============================== */
-
 .deep-stats {
     display: flex;
     flex-wrap: wrap;
@@ -494,10 +445,6 @@ body {
 }
 
 
-/* ==============================
-   11. DETAILED LESSONS
-============================== */
-
 .deep-lesson {
     background: #fff;
     border: 1px solid #e7eaf1;
@@ -520,11 +467,6 @@ body {
     color: #51596b;
 }
 
-
-/* ==============================
-   12. STUDY CALLOUT
-============================== */
-
 .study-callout {
     background: #f4f2ff;
     border-left: 4px solid #6558d3;
@@ -536,11 +478,6 @@ body {
 .study-callout p {
     margin: 6px 0 0;
 }
-
-
-/* ==============================
-   13. MODULE REVIEW
-============================== */
 
 .module-review {
     background: #f8f9fc;
@@ -563,12 +500,6 @@ body {
 .module-review li {
     margin: 8px 0;
 }
-
-
-/* ==============================
-   14. LESSON EXPANSION
-============================== */
-
 .lesson-expansion {
     margin-top: 22px;
     padding: 22px;
@@ -608,12 +539,6 @@ body {
 .lesson-expansion li {
     padding: 3px 0;
 }
-
-
-/* ==============================
-   15. EXPANSION CALLOUT
-============================== */
-
 .expansion-callout {
     margin: 16px 0;
     padding: 14px 16px;
@@ -626,23 +551,11 @@ body {
 .expansion-callout p {
     margin: 5px 0 0;
 }
-
-
-/* ==============================
-   16. LESSON COMPLETION
-============================== */
-
 .lesson-completion {
     margin-top: 16px;
     padding-top: 12px;
     border-top: 1px solid #e8e7f2;
 }
-
-
-/* ==============================
-   17. STUDY GUIDANCE
-============================== */
-
 .study-guidance {
     margin-top: 17px;
     padding: 15px 17px;
@@ -664,13 +577,6 @@ body {
     line-height: 1.8;
 }
 
-
-/* ==============================
-   18. RESPONSIVE DESIGN
-============================== */
-
-/* Tablets and smaller laptops */
-
 @media (max-width: 850px) {
     .study-layout {
         grid-template-columns: 1fr;
@@ -681,8 +587,6 @@ body {
     }
 }
 
-
-/* Medium and small screens */
 
 @media (max-width: 760px) {
     .deep-module-grid {

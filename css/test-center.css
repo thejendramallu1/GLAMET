@@ -1,18 +1,9 @@
 
-/* ==============================
-   1. GENERAL TEST PAGE STYLING
-============================== */
-
 .test-page {
     background: #f5f6fc;
     color: #25243a;
     min-height: 100vh;
 }
-
-
-/* ==============================
-   2. TEST NAVIGATION BAR
-============================== */
 
 .test-navbar {
     background: #fff;
@@ -50,21 +41,11 @@
 }
 
 
-/* ==============================
-   3. MAIN TEST CONTAINER
-============================== */
-
 .test-container {
     width: 90%;
     max-width: 1050px;
     margin: 32px auto 45px;
 }
-
-
-/* ==============================
-   4. TEST WELCOME SECTION
-============================== */
-
 .test-welcome {
     text-align: center;
     padding: 34px 15px;
@@ -86,12 +67,6 @@
 .test-welcome p {
     color: #777;
 }
-
-
-/* ==============================
-   5. TEST INFORMATION CARD
-============================== */
-
 .test-card {
     background: #fff;
     padding: 34px;
@@ -120,11 +95,6 @@
     font-size: 14px;
 }
 
-
-/* ==============================
-   6. TEST DETAILS
-============================== */
-
 .test-info {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -152,11 +122,6 @@
     font-size: 12px;
 }
 
-
-/* ==============================
-   7. TEST INSTRUCTIONS
-============================== */
-
 .test-card h3 {
     margin: 20px 0 9px;
     font-size: 16px;
@@ -171,11 +136,6 @@
 .test-instructions li {
     margin: 7px 0;
 }
-
-
-/* ==============================
-   8. TEST START BUTTON
-============================== */
 
 .test-button {
     display: inline-block;
@@ -196,11 +156,6 @@
     background: #5142a8;
 }
 
-
-/* ==============================
-   9. TEST TIPS SECTION
-============================== */
-
 .test-tips {
     margin-top: 22px;
     padding: 23px 26px;
@@ -218,12 +173,6 @@
     color: #6e6b83;
     font-size: 14px;
 }
-
-
-/* ==============================
-   10. TEST PAGE FOOTER
-============================== */
-
 .test-footer {
     text-align: center;
     padding: 20px;
@@ -231,10 +180,6 @@
     font-size: 12px;
 }
 
-
-/* ==============================
-   11. EXAM HEADING
-============================== */
 
 .exam-heading {
     text-align: center;
@@ -267,11 +212,6 @@
     font-weight: 700;
 }
 
-
-/* ==============================
-   12. EXAM QUESTIONS
-============================== */
-
 .exam-question {
     background: #fff;
     padding: 24px;
@@ -292,12 +232,6 @@
     font-size: 17px;
     margin-bottom: 15px;
 }
-
-
-/* ==============================
-   13. EXAM ANSWER OPTIONS
-============================== */
-
 .exam-option {
     display: block;
     padding: 9px 11px;
@@ -316,11 +250,6 @@
     accent-color: #6554c0;
 }
 
-
-/* ==============================
-   14. EXAM NOTE
-============================== */
-
 .exam-note {
     padding: 15px 17px;
     background: #eeedfa;
@@ -331,11 +260,6 @@
     margin-top: 20px;
 }
 
-
-/* ==============================
-   15. FINISH TEST SECTION
-============================== */
-
 .finish-test-form {
     margin: 22px 0 0;
 }
@@ -345,11 +269,6 @@
     cursor: pointer;
     font: inherit;
 }
-
-
-/* ==============================
-   16. TEST RESULT BANNER
-============================== */
 
 .result-banner {
     background: #fff;
@@ -376,12 +295,6 @@
     color: #777;
     font-size: 14px;
 }
-
-
-/* ==============================
-   17. ANSWER REFERENCE SECTION
-============================== */
-
 .answer-reference {
     background: #fff;
     border-radius: 12px;
@@ -401,12 +314,6 @@
     font-size: 14px;
     margin: 5px 0;
 }
-
-
-/* ==============================
-   18. CORRECT ANSWER LABEL
-============================== */
-
 .answer-correct {
     display: inline-block;
     color: #20834c;
@@ -418,12 +325,6 @@
     font-weight: 700;
     font-size: 13px;
 }
-
-
-/* ==============================
-   19. RESULT NOTE
-============================== */
-
 .result-note {
     margin: 18px 0;
     padding: 15px 18px;
@@ -434,12 +335,6 @@
     color: #5c5685;
     font-size: 13px;
 }
-
-
-/* ==============================
-   20. RESPONSIVE DESIGN
-============================== */
-
 @media (max-width: 700px) {
 
     .test-navbar {
